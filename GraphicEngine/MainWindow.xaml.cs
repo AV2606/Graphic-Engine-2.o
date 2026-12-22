@@ -44,7 +44,6 @@ namespace GraphicEngine
             unsafe
             {
                 byte* pixels = (byte*)bitmap.BackBuffer;
-
                 var pixelsArray = this.pixels.GetPixels();
                 for (int i = 0; i < pixelsArray.Length; i++)
                 {
