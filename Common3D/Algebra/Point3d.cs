@@ -16,6 +16,11 @@ namespace Common3D.Algebra
             Z = z;
         }
 
+        public double Dot(Point3d b)
+        {
+            return this.X * b.X + this.Y * b.Y + this.Z * b.Z;
+        }
+
         public static Point3d operator +(Point3d a, Point3d b)
         {
             return new Point3d(a.X + b.X, a.Y + b.Y, a.Z + b.Z);
@@ -29,6 +34,7 @@ namespace Common3D.Algebra
         {
             return new Point3d(a.X * scalar, a.Y * scalar, a.Z * scalar);
         }
+        
         public static Point3d operator *(double scalar, Point3d a)
         {
             return new Point3d(a.X * scalar, a.Y * scalar, a.Z * scalar);

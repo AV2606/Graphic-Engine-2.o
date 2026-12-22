@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Text;
 
-namespace Common3D.StageItems
+namespace GraphicStage.StageItems
 {
     public interface IStageItem
     {

@@ -1,4 +1,5 @@
 ﻿using Common2D.ColorScheme;
+using Common3D.Algebra;
 using GraphicStage.ViewItems;
 using System;
 using System.Collections.Generic;
@@ -8,6 +9,6 @@ namespace GraphicStage.TexturesItems
 {
     public interface ITexture
     {
-        public Span<BGRA> Intersect(Ray ray);
+        public Span<(Point3d,BGRA)> Intersect(Ray ray);
     }
 }
