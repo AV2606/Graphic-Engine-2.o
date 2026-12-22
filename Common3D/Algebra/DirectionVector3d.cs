@@ -6,12 +6,14 @@ namespace Common3D.Algebra
 {
     public struct DirectionVector3d : IVector
     {
-        public Point3d pointVector { get; internal set; }
-        public Point3d Direction { get=> pointVector; }
+        public readonly static DirectionVector3d Ahead = new DirectionVector3d(new Point3d(1, 1, 1)).Normalize();
+
+        public Point3d PointVector { get; set; }
+        public Point3d Direction { get=> PointVector; }
 
         public DirectionVector3d(Point3d direction)
         {
-            pointVector = direction;
+            PointVector = direction;
         }
         public static DirectionVector3d operator +(DirectionVector3d a, IVector b)
         {

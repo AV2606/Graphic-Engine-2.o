@@ -19,7 +19,7 @@ namespace GraphicStage.StageItems
             Direction = direction;
         }
 
-        public BGRA Color { get; set; } = BGRA.White;
+        public BGRA Color { get; set; } = new BGRA(255,0,0,255);
 
         /// <summary>
         /// Intersects the ray with the ball. Returns an empty span on a miss,

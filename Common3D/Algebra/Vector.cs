@@ -6,13 +6,13 @@ namespace Common3D.Algebra
 {
     public class Vector : IVector
     {
-        public Point3d pointVector { get; set; }
+        public Point3d PointVector { get; set; }
 
         public Vector() { }
 
         public Vector(Point3d point3D)
         {
-            this.pointVector = point3D;
+            this.PointVector = point3D;
         }
 
         public static Vector operator +(Vector a, IVector b)
@@ -37,35 +37,35 @@ namespace Common3D.Algebra
     {
         public static DirectionVector3d Normalize<T>(this T vector) where T : IVector
         {
-            double length = Math.Sqrt(vector.pointVector.X * vector.pointVector.X + vector.pointVector.Y * vector.pointVector.Y + vector.pointVector.Z * vector.pointVector.Z);
+            double length = Math.Sqrt(vector.PointVector.X * vector.PointVector.X + vector.PointVector.Y * vector.PointVector.Y + vector.PointVector.Z * vector.PointVector.Z);
             if (length == 0)
                 throw new InvalidOperationException("Cannot normalize a zero-length vector.");
-            return new DirectionVector3d(new Point3d(vector.pointVector.X / length, vector.pointVector.Y / length, vector.pointVector.Z / length));
+            return new DirectionVector3d(new Point3d(vector.PointVector.X / length, vector.PointVector.Y / length, vector.PointVector.Z / length));
         }
 
         public static double Length<T>(this T vector) where T : IVector
         {
-            return Math.Sqrt(vector.pointVector.X * vector.pointVector.X + vector.pointVector.Y * vector.pointVector.Y + vector.pointVector.Z * vector.pointVector.Z);
+            return Math.Sqrt(vector.PointVector.X * vector.PointVector.X + vector.PointVector.Y * vector.PointVector.Y + vector.PointVector.Z * vector.PointVector.Z);
         }
 
         internal static T Add<T,U>(T vector1, U vector2) where T : IVector, new() where U : IVector
         {
             var r= new T();
-            r.pointVector = new Point3d(vector1.pointVector.X + vector2.pointVector.X, vector1.pointVector.Y + vector2.pointVector.Y, vector1.pointVector.Z + vector2.pointVector.Z);
+            r.PointVector = new Point3d(vector1.PointVector.X + vector2.PointVector.X, vector1.PointVector.Y + vector2.PointVector.Y, vector1.PointVector.Z + vector2.PointVector.Z);
             return r;
         }
 
         public static T Subtract<T,U>(T vector1, U vector2) where T : IVector, new() where U : IVector
         {
             var r = new T();
-            r.pointVector = new Point3d(vector1.pointVector.X - vector2.pointVector.X, vector1.pointVector.Y - vector2.pointVector.Y, vector1.pointVector.Z - vector2.pointVector.Z);
+            r.PointVector = new Point3d(vector1.PointVector.X - vector2.PointVector.X, vector1.PointVector.Y - vector2.PointVector.Y, vector1.PointVector.Z - vector2.PointVector.Z);
             return r;
         }
 
         public static T Multiply<T>(T vector, double scalar) where T : IVector, new()
         {
             var r = new T();
-            r.pointVector = new Point3d(vector.pointVector.X * scalar, vector.pointVector.Y * scalar, vector.pointVector.Z * scalar);
+            r.PointVector = new Point3d(vector.PointVector.X * scalar, vector.PointVector.Y * scalar, vector.PointVector.Z * scalar);
             return r;
         }
 

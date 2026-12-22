@@ -21,6 +21,8 @@ namespace Common3D.Algebra
             return this.X * b.X + this.Y * b.Y + this.Z * b.Z;
         }
 
+        public double Length => Math.Sqrt(X * X + Y * Y + Z * Z);
+
         public static Point3d operator +(Point3d a, Point3d b)
         {
             return new Point3d(a.X + b.X, a.Y + b.Y, a.Z + b.Z);

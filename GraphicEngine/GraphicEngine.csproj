@@ -11,6 +11,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Common2D\Common2D.csproj" />
+    <ProjectReference Include="..\GraphicStage\GraphicStage.csproj" />
   </ItemGroup>
 
 </Project>

@@ -2,4 +2,5 @@
   <Project Path="Common2D/Common2D.csproj" Id="fe6b7178-a56b-447c-9d9f-f6c398bc4f58" />
   <Project Path="Common3D/Common3D.csproj" Id="120d3c94-61bd-4192-b3ca-28ad56ef0e1e" />
   <Project Path="GraphicEngine/GraphicEngine.csproj" Id="60fe30b6-2ef4-41a5-a82b-92f5790035e5" />
+  <Project Path="GraphicStage/GraphicStage.csproj" Id="48b3f620-a719-431b-af08-d3dfa0ac8b35" />
 </Solution>
